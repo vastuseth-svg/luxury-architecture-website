@@ -1,0 +1,300 @@
+/* Light Mode Global Styles */
+
+/* Root background */
+.light {
+  background: #B01D00;
+  color: #F5EDEB;
+}
+
+/* Apply to all page containers in light mode */
+.light .relative.z-10 {
+  color: var(--foreground);
+}
+
+/* Headings in light mode */
+.light h1,
+.light h2,
+.light h3,
+.light h4,
+.light h5,
+.light h6 {
+  color: #FFFFFF !important;
+}
+
+/* Body text in light mode */
+.light p {
+  color: #F5EDEB;
+}
+
+/* Specific white text overrides */
+.light .text-white {
+  color: #FFFFFF !important;
+}
+
+/* Black text should be white in light mode */
+.light .text-black {
+  color: #F5EDEB !important;
+}
+
+/* Muted/secondary text */
+.light .text-white\/70,
+.light .text-white\/50,
+.light .text-white\/80,
+.light .text-gray-400,
+.light .text-gray-500,
+.light .text-gray-600 {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Primary brand colors in light mode */
+.light .text-\[\#9CC9E3\] {
+  color: #FFFFFF !important;
+}
+
+.light .text-\[\#D0BB57\] {
+  color: #D4AF6A !important;
+}
+
+/* Icon colors */
+.light svg {
+  color: inherit;
+}
+
+.light .text-\[\#D0BB57\] svg {
+  color: #D4AF6A !important;
+}
+
+/* Links in light mode */
+.light a {
+  color: #FFFFFF;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.light a:hover {
+  filter: brightness(1.2);
+}
+
+/* Link hover states */
+.light .hover\:text-\[\#9CC9E3\]:hover {
+  color: #FFFFFF !important;
+  filter: brightness(1.15);
+}
+
+.light .hover\:text-\[\#D0BB57\]:hover {
+  color: #D4AF6A !important;
+}
+
+/* Buttons - Primary */
+.light .bg-\[\#9CC9E3\],
+.light button.bg-primary {
+  background: #FFFFFF !important;
+  color: #B01D00 !important;
+  border-color: #FFFFFF !important;
+}
+
+.light .bg-\[\#9CC9E3\]:hover,
+.light button.bg-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3);
+}
+
+/* Buttons - Secondary/Outlined */
+.light .border-\[\#9CC9E3\],
+.light button[class*="border-"] {
+  border-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+}
+
+.light .border-\[\#9CC9E3\]:hover,
+.light button[class*="border-"]:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  transform: translateY(-2px);
+}
+
+/* Cards */
+.light .bg-white\/5,
+.light .bg-white\/10 {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.light .bg-white\/5:hover,
+.light .bg-white\/10:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Accent colors */
+.light .text-\[\#9CC9E3\],
+.light .text-primary {
+  color: #FFFFFF !important;
+}
+
+.light .text-\[\#D0BB57\],
+.light .text-accent {
+  color: #D4AF6A !important;
+}
+
+/* Form inputs */
+.light input,
+.light textarea,
+.light select {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: #F5EDEB !important;
+}
+
+.light input::placeholder,
+.light textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.light input:focus,
+.light textarea:focus,
+.light select:focus {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
+/* Category/Tag badges */
+.light .bg-\[\#D0BB57\]\/20,
+.light .bg-accent\/20 {
+  background: rgba(212, 175, 106, 0.25) !important;
+  color: #D4AF6A !important;
+}
+
+/* Success messages */
+.light .bg-\[\#9CC9E3\]\/20 {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.light .border-\[\#9CC9E3\] {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Navbar in light mode - handled in Navbar component */
+
+/* Footer in light mode - handled in Footer component */
+
+/* Overlays */
+.light .bg-\[\#2c597087\] {
+  background: rgba(176, 29, 0, 0.3) !important;
+}
+
+/* Featured sections */
+.light .bg-gradient-to-r {
+  color: #FFFFFF !important;
+}
+
+/* Stats/Numbers */
+.light .text-5xl,
+.light .text-6xl,
+.light .text-7xl,
+.light .text-4xl,
+.light .text-3xl,
+.light .text-2xl,
+.light .text-xl {
+  color: #FFFFFF !important;
+}
+
+/* Project/Blog cards - light mode adaptations */
+.light .blog-card .card-title,
+.light .project-card .card-title {
+  color: #FFFFFF !important;
+}
+
+.light .blog-card .card-description,
+.light .project-card .card-description {
+  color: #F5EDEB !important;
+}
+
+.light .card-footer-title {
+  color: #FFFFFF !important;
+}
+
+.light .card-footer-meta {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Animated button in light mode */
+.light .animated-btn {
+  border-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+}
+
+.light .animated-btn:hover {
+  border-color: #D4AF6A !important;
+  color: #D4AF6A !important;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Filters and search */
+.light .bg-\[\#9CC9E3\] {
+  background: #FFFFFF !important;
+  color: #B01D00 !important;
+}
+
+/* Ensure proper contrast for readability */
+.light .backdrop-blur-sm {
+  backdrop-filter: blur(8px);
+}
+
+/* Hero sections */
+.light .text-transparent {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Service cards */
+.light .hover\:bg-white\/10:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.light .hover\:bg-white\/20:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Team member cards */
+.light .group:hover .opacity-0 {
+  color: #F5EDEB !important;
+}
+
+/* Dividers */
+.light .border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.light .border-white\/20 {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Border hover states */
+.light .hover\:border-\[\#9CC9E3\]\/50:hover {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Transform and transition effects */
+.light .hover\:transform:hover {
+  transform: translateY(-8px);
+}
+
+.light .hover\:-translate-y-2:hover {
+  transform: translateY(-8px);
+}
+
+/* Image hover effects */
+.light .hover\:scale-110:hover {
+  transform: scale(1.1);
+}
+
+/* Specific page overlays */
+.light .bg-black\/50,
+.light .bg-black\/20 {
+  background: rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Gradient backgrounds */
+.light .bg-gradient-to-top {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5) 0%, transparent 100%) !important;
+}
